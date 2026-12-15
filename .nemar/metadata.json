@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Dataset accompanying 'The Representation of Priors and Decisions in The Human Parietal Cortex'",
+  "description": "A derivative MEG dataset of source-localized time-frequency power epochs from 26 participants performing a dot-motion perceptual decision-making task. Eight source-space virtual channels, including bilateral parietal, frontal eye field and visual regions, are provided as 5-second epochs. It accompanies a study of how priors and decisions are represented in the human parietal cortex.",
+  "methods_description": "Original MEG was acquired at 1.2 kHz with an Elekta Neuromag VectorView 306 system. Processing used MaxFilter, downsampling to 200 Hz, 1-80 Hz band-pass and 50 Hz band-stop filtering, artifact rejection, ICA, LCMV beamforming, and sliding-window time-frequency analysis. The deposited source-space power time series are sampled at 20 Hz.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Marshall, Tom Rhys": {
       "orcid": "0000-0001-6628-0218",
@@ -25,6 +30,28 @@
     },
     "O'Reilly, Jill X": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Parietal Lobe",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010296"
+    },
+    {
+      "term": "decision making"
+    },
+    {
+      "term": "priors"
+    },
+    {
+      "term": "source localization"
+    },
+    {
+      "term": "time-frequency power"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.10209832",
@@ -47,43 +74,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset accompanying 'The Representation of Priors and Decisions in The Human Parietal Cortex'",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "47.89 MB (27 files)"
   ],
   "formats": [
     ".fif",
     ".json",
-    ".tsv"
+    ".md",
+    ".tsv",
+    ".yml"
   ],
-  "description": "A derivative MEG dataset of source-localized, time-frequency power epochs from 26 participants performing a dot-motion perceptual decision-making task. Eight source-space virtual channels, including parietal, frontal eye field and occipital sites, are provided as 5-second epochs. The data accompany a study of how priors and decisions are represented in the human parietal cortex.",
-  "methods_description": "Original MEG was acquired at 1.2 kHz with an Elekta Neuromag VectorView 306 system. Processing used MaxFilter, downsampling to 200 Hz, 1-80 Hz band-pass and 50 Hz band-stop filtering, artifact rejection, ICA, LCMV beamforming, and sliding-window time-frequency analysis. The resulting source-space power series were deposited at 20 Hz.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "perceptual decision-making"
-    },
-    {
-      "term": "parietal cortex"
-    },
-    {
-      "term": "source localization"
-    },
-    {
-      "term": "time-frequency power"
-    },
-    {
-      "term": "priors"
-    }
-  ],
-  "source_hash": "8ea81eda969ab351715bcf217f9f69079568fb4f2c56e9081cac6f921c4f1cf5"
+  "source_hash": "b902cd1c1734815315dd323db53e125cbb84f97cb81cbe834ae31f14b7370a69"
 }
