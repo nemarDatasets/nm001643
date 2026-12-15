@@ -1,0 +1,37 @@
+{
+  "Name": "Dataset accompanying 'The Representation of Priors and Decisions in The Human Parietal Cortex'",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Marshall, Tom Rhys",
+    "Ruesseler, Maria",
+    "Hunt, Laurence T",
+    "O'Reilly, Jill X"
+  ],
+  "EthicsApprovals": [
+    "Ethical approval for the study was granted by the local ethics board (Medical Sciences Interdivisional Research Ethics Committee, R53476/RE004), and all participants provided written informed consent."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "FieldTrip, OSL, MaxFilter and custom MATLAB preprocessing reported by the source article",
+      "Description": "Maxwell filtering, 1-80 Hz band-pass filtering, 50 Hz band-stop filtering, downsampling to 200 Hz, artifact rejection, ICA, LCMV beamforming, and time-frequency power extraction into eight source-space virtual channels"
+    },
+    {
+      "Name": "NEMAR Digestion Framework",
+      "Description": "Concatenated the deposited 600 five-second epochs per participant without changing sample values and wrote BIDS-compatible FIF plus sidecars"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.10209832",
+      "URL": "https://zenodo.org/records/10209832"
+    }
+  ],
+  "HowToAcknowledge": "Cite the versioned source dataset DOI 10.5281/zenodo.10209832 and Marshall et al. (2024), doi:10.1371/journal.pbio.3002383.",
+  "DatasetLinks": {
+    "source": "https://zenodo.org/records/10209832",
+    "paper": "https://doi.org/10.1371/journal.pbio.3002383"
+  }
+}

@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Converted all 26 deposited participant source-power structures from data_2.mat through data_5.mat to a BIDS derivative.
+  - Preserved all 15,300 deposited five-second epochs and eight source virtual channels per participant; omitted model, code, and figure-summary files described in README.
+  - Source: versioned Zenodo DOI 10.5281/zenodo.10209832.

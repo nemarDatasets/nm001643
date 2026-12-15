@@ -1,0 +1,38 @@
+{
+  "onset": {
+    "Description": "Start of each concatenated source epoch",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the deposited source epoch",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Perceptual decision-making condition described by the source",
+    "Levels": {
+      "dot_motion": "Dot-motion perceptual decision-making trial"
+    }
+  },
+  "trial_number": {
+    "Description": "Source reg_trn value"
+  },
+  "motion_balance": {
+    "Description": "Source reg_ab value; numerical coding retained without reinterpretation"
+  },
+  "coherence": {
+    "Description": "Source reg_rel value; numerical coding retained without reinterpretation"
+  },
+  "prior_probability": {
+    "Description": "Source reg_pri value"
+  },
+  "reaction_time_ms": {
+    "Description": "Source reg_rt value",
+    "Units": "ms"
+  },
+  "saccade_direction": {
+    "Description": "Source reg_saccdir code; code meaning not documented in the deposited files"
+  },
+  "feedback": {
+    "Description": "Source fb code; code meaning not documented in the deposited files"
+  }
+}

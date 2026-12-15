@@ -1,0 +1,9 @@
+name	type	units	description	sampling_frequency	status	status_description
+lHTag	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+rHTag	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+lFEF	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+rFEF	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+lPar	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+rPar	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+lHTagOcc	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a
+rHTagOcc	MISC	n/a	Source-space virtual-channel power; physical unit not documented by the source	20	good	n/a

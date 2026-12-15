@@ -1,0 +1,19 @@
+{
+  "TaskName": "dot motion perceptual decision making",
+  "SamplingFrequency": 20,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "Source preprocessing": {
+      "Description": "The source article reports acquisition at 1200 Hz, Maxwell filtering, downsampling to 200 Hz, 1-80 Hz band-pass and 50 Hz band-stop filtering, artifact rejection, ICA, LCMV source projection, and sliding-window time-frequency power extraction. The deposited virtual-channel time axis is sampled at 20 Hz."
+    }
+  },
+  "RecordingType": "epoched",
+  "EpochLength": 5,
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 0,
+  "MiscChannelCount": 8,
+  "InstitutionName": "University of Oxford",
+  "ManufacturersModelName": "Elekta Neuromag VectorView 306 (original acquisition; only derived source-space power is deposited)"
+}
